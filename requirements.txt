@@ -1,0 +1,33 @@
+# MusicGen AI-Driven Clients – minimal inference requirements
+
+# --- Core PyTorch stack ---
+torch==2.1.0
+torchaudio==2.1.0
+torchvision==0.16.0
+torchtext==0.16.0
+
+# --- Array / math ---
+numpy==1.26.4
+
+# --- Audio / DSP ---
+soundfile
+librosa
+encodec
+
+# --- Hugging Face / Transformers ---
+sentencepiece
+huggingface_hub
+tqdm
+transformers==4.37.2
+
+# --- AudioCraft / flow-matching / metrics ---
+torchdiffeq
+torchmetrics
+xformers==0.0.22.post7
+
+# --- AudioCraft helper deps ---
+julius
+omegaconf
+flashy
+num2words
+spacy==3.7.6
